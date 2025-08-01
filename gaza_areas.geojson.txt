@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "region_name": "Gaza City" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[34.190,31.527],[34.235,31.527],[34.235,31.565],[34.190,31.565],[34.190,31.527]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "region_name": "Middle Area" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[34.235,31.460],[34.285,31.460],[34.285,31.510],[34.235,31.510],[34.235,31.460]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "region_name": "North Gaza" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[34.270,31.560],[34.320,31.560],[34.320,31.610],[34.270,31.610],[34.270,31.560]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "region_name": "Rafah" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[34.230,31.410],[34.280,31.410],[34.280,31.450],[34.230,31.450],[34.230,31.410]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "region_name": "Khan Yunis" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[34.220,31.470],[34.270,31.470],[34.270,31.510],[34.220,31.510],[34.220,31.470]]]
+      }
+    }
+  ]
+}

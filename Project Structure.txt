@@ -1,0 +1,12 @@
+project-name/ Gaza Humanitarian Needs Assessment
+├── data/
+│   ├── raw_data.xlsx
+│   └── cleaned_data.xlsx
+├── analysis/
+│   └── analysis_notebook.ipynb (gaza_humanitarian_needs_assessment)
+├── dashboard/
+│   └── final_dashboard.pbix (GazaNeeds-FinalDashboard)
+├── forms/
+│   └── kobo_form.xlsx
+├── README.md
+└── requirements.txt
